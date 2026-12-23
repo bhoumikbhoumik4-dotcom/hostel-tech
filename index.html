@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080d18" />
+  <meta name="description" content="Hostel Tech — discover open-source games, developer tools and AI agents." />
+  <title>Hostel Tech — Open Source Hub</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Hostel Tech home">
+      <span class="brand-mark">H<span>T</span></span>
+      <span>HOSTEL<span class="brand-muted">TECH</span><small>OPEN SOURCE HUB</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#explore">Explore</a><a href="#agents">AI Agents</a><a href="#about">About</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">☼</button>
+      <a class="github-btn" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> THE COMMUNITY TOOLKIT FOR BUILDERS</div>
+        <h1>Build more.<br /><span class="gradient-text">Spend less.</span></h1>
+        <p class="hero-lede">Your launchpad for open-source games, powerful creative tools and AI coding agents. Discover projects, explore their code and start building.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#explore">Explore resources <span>→</span></a>
+          <a class="text-btn" href="https://github.com/topics/open-source" target="_blank" rel="noreferrer">Browse open source ↗</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong id="resourceCount">15+</strong><span>CURATED RESOURCES</span></div>
+          <div><strong>3</strong><span>DISCOVERY CATEGORIES</span></div>
+          <div><strong>₹0</strong><span>TO EXPLORE</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstract digital technology illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core"><span>HT</span><small>CREATE / SHARE</small></div>
+        <div class="float-card card-code"><span class="mini-icon cyan">⌘</span><div><b>OPEN SOURCE</b><small>Code you can inspect</small></div></div>
+        <div class="float-card card-ai"><span class="mini-icon purple">✳</span><div><b>AI AGENTS</b><small>Build with assistance</small></div></div>
+        <div class="float-card card-game"><span class="mini-icon orange">▣</span><div><b>GAMES & TOOLS</b><small>Make something great</small></div></div>
+        <div class="spark spark-one"></div><div class="spark spark-two"></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <span>DISCOVER</span><i></i><span>LEARN</span><i></i><span>FORK</span><i></i><span>CREATE</span>
+      <span class="trust-note">Independent directory · Not affiliated with listed projects</span>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE RESOURCE LIBRARY</div><h2>Find your next <span class="gradient-text">tool.</span></h2></div>
+        <span class="results-label" id="resultsLabel">Showing all resources</span>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games, tools, agents..." autocomplete="off" /><kbd>/</kbd></label>
+        <div class="filter-row" id="filterRow" aria-label="Filter resources">
+          <button class="filter active" data-filter="all">All resources</button>
+          <button class="filter" data-filter="games">🎮 Games</button>
+          <button class="filter" data-filter="tools">🧰 Tools</button>
+          <button class="filter" data-filter="agents">✳ AI agents</button>
+          <button class="filter" data-filter="saved">♡ Saved</button>
+        </div>
+      </div>
+      <div class="resource-grid" id="resourceGrid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No resources found</h3><p>Try another search or category.</p><button class="text-btn" id="clearFilters">Clear filters</button></div>
+    </section>
+
+    <section class="agent-feature" id="agents">
+      <div class="agent-glow"></div>
+      <div class="agent-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR AI DEVELOPMENT CREW</div>
+        <h2>Let an agent help<br />you <span class="gradient-text">build faster.</span></h2>
+        <p>Explore open-source coding agents. Some run locally or can connect to a model provider. Software may be free while model usage, hosting or hardware can still cost money.</p>
+        <a class="primary-btn" href="#explore" id="agentExplore">Explore AI agents <span>→</span></a>
+      </div>
+      <div class="agent-stack">
+        <div class="agent-stack-card"><span class="agent-symbol purple">✳</span><div><b>OpenHands</b><small>AI software development agent</small></div><span class="stack-tag">OPEN SOURCE</span></div>
+        <div class="agent-stack-card"><span class="agent-symbol cyan">⌘</span><div><b>Aider</b><small>AI pair programming in your terminal</small></div><span class="stack-tag">OPEN SOURCE</span></div>
+        <div class="agent-stack-card"><span class="agent-symbol orange">◈</span><div><b>Continue</b><small>Open-source AI code assistant</small></div><span class="stack-tag">OPEN SOURCE</span></div>
+      </div>
+    </section>
+
+    <section class="how-section" id="about">
+      <div class="eyebrow">A SIMPLE WAY TO START</div><h2>From curious to <span class="gradient-text">creator.</span></h2>
+      <div class="steps">
+        <article><span>01</span><h3>Discover</h3><p>Find a project that matches what you want to create.</p></article>
+        <article><span>02</span><h3>Check the license</h3><p>Read the project license and usage terms before reusing or distributing it.</p></article>
+        <article><span>03</span><h3>Build & share</h3><p>Learn from the source, make something original and share your work.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">H<span>T</span></span><span>HOSTEL<span class="brand-muted">TECH</span><small>OPEN SOURCE HUB</small></span></a>
+    <p>Made for curious minds. Built for the open web.</p>
+    <span>© <span id="year"></span> Hostel Tech</span>
+  </footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "Hostel Tech",
+  "short_name": "Hostel Tech",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080d18",
+  "theme_color": "#080d18",
+  "description": "Open-source games, tools and AI agents directory.",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
